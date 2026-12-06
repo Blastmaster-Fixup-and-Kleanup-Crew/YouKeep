@@ -1,0 +1,21 @@
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        "040904B0"
+        BEGIN
+            VALUE "CompanyName", "Blastmaster Fixup and Kleanup Crew's Software Division\0"
+            VALUE "FileDescription", "YouKeep - YouTube MP4 Downloader\0"
+            VALUE "FileVersion", "1.0.0\0"
+            VALUE "InternalName", "YouKeep\0"
+            VALUE "OriginalFilename", "YouKeep.exe\0"
+            VALUE "ProductName", "YouKeep\0"
+            VALUE "ProductVersion", "1.0.0\0"
+            VALUE "LegalCopyright", Copyright (c) 2026 BFKC's Software Division\0"
+        END
+    END
+
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
